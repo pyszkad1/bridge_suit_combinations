@@ -1,0 +1,77 @@
+================================================================
+  BRIDGE SUIT COMBINATION ANALYZER
+================================================================
+  North : JT32
+  South : A854
+  Missing: KQ976  (5 cards)
+  Max tricks: 4
+
+  Target: 3+ tricks   (40.7%)
+    All first plays:
+      Lead J/T    from North:  40.7% ◄ best
+      Lead 3/2    from North:   6.8%
+      Lead A      from South:   6.8%
+      Lead 8      from South:  27.1%
+      Lead 5/4    from South:  33.9%
+
+    Strategy for Lead J/T from North (40.7%):
+      East plays K (13% of layouts):
+        → South plays A     :  10.2% ◄
+        → South plays 8/5/4 :   3.4%
+      East plays Q (35% of layouts):
+        → South plays A     :  20.3% ◄
+        → South plays 8     :   6.8%
+        → South plays 5/4   :  13.6%
+      East plays 9 (25% of layouts):
+        → South plays A     :   3.4%
+        → South plays 8/5/4 :  10.2% ◄
+      East plays 7 (10% of layouts):
+        → South plays A/8/5/4:   0.0% ◄
+      East plays 6 (15% of layouts):
+        → South plays A/8/5/4:   0.0% ◄
+      East plays void (2% of layouts):
+        → South plays A/8/5/4:   0.0% ◄
+
+  Target: 2+ tricks   (100.0%)
+    All first plays:
+      Lead J/T    from North: 100.0% ◄ best
+      Lead 3/2    from North:  98.0%
+      Lead A      from South:  92.4%
+      Lead 8      from South:  89.6%
+      Lead 5/4    from South: 100.0% ◄ best
+
+    Strategy for Lead J/T from North (100.0%):
+      East plays K (13% of layouts):
+        → South plays A/8/5/4:  13.0% ◄
+      East plays Q (35% of layouts):
+        → South plays A/5/4 :  35.0% ◄
+        → South plays 8     :  26.6%
+      East plays 9 (25% of layouts):
+        → South plays A/5/4 :  25.4% ◄
+        → South plays 8     :  19.8%
+      East plays 7 (10% of layouts):
+        → South plays A/8/5/4:   9.6% ◄
+      East plays 6 (15% of layouts):
+        → South plays A     :  13.0%
+        → South plays 8/5/4 :  15.0% ◄
+      East plays void (2% of layouts):
+        → South plays A/8/5/4:   2.0% ◄
+
+    Strategy for Lead 5/4 from South (100.0%):
+      West plays K (10% of layouts):
+        → North plays J/T/3/2:   9.6% ◄
+      West plays Q (26% of layouts):
+        → North plays J/T/3/2:  26.0% ◄
+      West plays 9 (45% of layouts):
+        → North plays J/T   :  44.7% ◄
+        → North plays 3/2   :  39.0%
+      West plays 7 (3% of layouts):
+        → North plays J/T   :   2.8% ◄
+        → North plays 3/2   :   0.0%
+      West plays 6 (15% of layouts):
+        → North plays J/T   :  15.0% ◄
+        → North plays 3/2   :  10.2%
+      West plays void (2% of layouts):
+        → North plays J/T   :   2.0% ◄
+        → North plays 3/2   :   0.0%
+

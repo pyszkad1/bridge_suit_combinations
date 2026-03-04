@@ -1,0 +1,48 @@
+    def test_q_akjt_xxx_4(self):
+        """AKJT/xxx 4 tricks = 28%"""
+        self.assertAlmostEqual(self._opt("AKJT", "xxx", 4), 28, delta=5)
+
+    def test_q_akjt_xxxx_4(self):
+        """AKJT/xxxx 4 tricks = 40%"""
+        self.assertAlmostEqual(self._opt("AKJT", "xxxx", 4), 40, delta=5)
+
+    def test_a_kqj98_xx_4(self):
+        """KQJ98/xx 4 tricks = 77%"""
+        self.assertAlmostEqual(self._opt("KQJ98", "xx", 4), 77, delta=5)
+
+    def test_a_kqj9_xxx_3(self):
+        """KQJ9/xxx 3 tricks = 73%"""
+        self.assertAlmostEqual(self._opt("KQJ9", "xxx", 3), 73, delta=5)
+
+    def test_a_kqj9_xxxx_3(self):
+        """KQJ9/xxxx 3 tricks = 82%"""
+        self.assertAlmostEqual(self._opt("KQJ9", "xxxx", 3), 82, delta=5)
+
+    def test_a_kqt9_xxx_3(self):
+        """KQT9/xxx 3 tricks = 36%"""
+        self.assertAlmostEqual(self._opt("KQT9", "xxx", 3), 36, delta=5)
+
+    def test_a_kqt9_xxxx_3(self):
+        """KQT9/xxxx 3 tricks = 60%"""
+        self.assertAlmostEqual(self._opt("KQT9", "xxxx", 3), 60, delta=5)
+
+    def test_k_ajt9_xxx_3(self):
+        """AJT9/xxx 3 tricks = 61%"""
+        self.assertAlmostEqual(self._opt("AJT9", "xxx", 3), 61, delta=5)
+
+    def test_k_ajt9_xxxx_3(self):
+        """AJT9/xxxx 3 tricks = 74%"""
+        self.assertAlmostEqual(self._opt("AJT9", "xxxx", 3), 74, delta=5)
+
+    def test_k_at98_xxx_2(self):
+        """AT98/xxx 2 tricks = 91%"""
+        self.assertAlmostEqual(self._opt("AT98", "xxx", 2), 91, delta=5)
+
+    def test_k_at98_xxxx_2(self):
+        """AT98/xxxx 2 tricks = 92%"""
+        self.assertAlmostEqual(self._opt("AT98", "xxxx", 2), 92, delta=5)
+
+    def test_a_qt98_xxxx_2(self):
+        """QT98/xxxx 2 tricks = 50%"""
+        self.assertAlmostEqual(self._opt("QT98", "xxxx", 2), 50, delta=5)
+

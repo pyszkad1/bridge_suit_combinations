@@ -1,0 +1,338 @@
+================================================================
+  BRIDGE SUIT COMBINATION ANALYZER
+================================================================
+  North : AKJ32
+  South : 7654
+  Missing: QT98  (4 cards)
+  Max tricks: 5
+
+  Target: 5+ tricks   (53.1%)
+    All first plays:
+      Lead A from North:  53.1% ◄ best
+      Lead K from North:  53.1% ◄ best
+      Lead J from North:   0.0%
+      Lead 3 from North:   0.0%
+      Lead 2 from North:   0.0%
+      Lead 7 from South:  53.1% ◄ best
+      Lead 6 from South:  53.1% ◄ best
+      Lead 5 from South:  53.1% ◄ best
+      Lead 4 from South:  53.1% ◄ best
+
+    Strategy for Lead A from North (53.1%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :   6.8% ◄
+        → South plays 6 :   6.8%
+        → South plays 5 :   6.8%
+        → South plays 4 :   6.8%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  13.6% ◄
+        → South plays 6 :  13.6%
+        → South plays 5 :  13.6%
+        → South plays 4 :  13.6%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  26.6% ◄
+        → South plays 6 :  26.6%
+        → South plays 5 :  26.6%
+        → South plays 4 :  26.6%
+      East plays void (5% of layouts):
+        → South plays 7 :   0.0% ◄
+        → South plays 6 :   0.0%
+        → South plays 5 :   0.0%
+        → South plays 4 :   0.0%
+
+    Strategy for Lead K from North (53.1%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :   6.8% ◄
+        → South plays 6 :   6.8%
+        → South plays 5 :   6.8%
+        → South plays 4 :   6.8%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  13.6% ◄
+        → South plays 6 :  13.6%
+        → South plays 5 :  13.6%
+        → South plays 4 :  13.6%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  26.6% ◄
+        → South plays 6 :  26.6%
+        → South plays 5 :  26.6%
+        → South plays 4 :  26.6%
+      East plays void (5% of layouts):
+        → South plays 7 :   0.0% ◄
+        → South plays 6 :   0.0%
+        → South plays 5 :   0.0%
+        → South plays 4 :   0.0%
+
+  Target: 4+ tricks   (95.2%)
+    All first plays:
+      Lead A from North:  95.2% ◄ best
+      Lead K from North:  95.2% ◄ best
+      Lead J from North:  90.4%
+      Lead 3 from North:  95.2% ◄ best
+      Lead 2 from North:  95.2% ◄ best
+      Lead 7 from South:  95.2% ◄ best
+      Lead 6 from South:  95.2% ◄ best
+      Lead 5 from South:  95.2% ◄ best
+      Lead 4 from South:  95.2% ◄ best
+
+    Strategy for Lead A from North (95.2%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  45.2% ◄
+        → South plays 6 :  45.2%
+        → South plays 5 :  45.2%
+        → South plays 4 :  45.2%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+    Strategy for Lead K from North (95.2%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  45.2% ◄
+        → South plays 6 :  45.2%
+        → South plays 5 :  45.2%
+        → South plays 4 :  45.2%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+  Target: 3+ tricks   (100.0%)
+    All first plays:
+      Lead A from North: 100.0% ◄ best
+      Lead K from North: 100.0% ◄ best
+      Lead J from North: 100.0% ◄ best
+      Lead 3 from North: 100.0% ◄ best
+      Lead 2 from North: 100.0% ◄ best
+      Lead 7 from South: 100.0% ◄ best
+      Lead 6 from South: 100.0% ◄ best
+      Lead 5 from South: 100.0% ◄ best
+      Lead 4 from South: 100.0% ◄ best
+
+    Strategy for Lead A from North (100.0%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  50.0% ◄
+        → South plays 6 :  50.0%
+        → South plays 5 :  50.0%
+        → South plays 4 :  50.0%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+    Strategy for Lead K from North (100.0%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  50.0% ◄
+        → South plays 6 :  50.0%
+        → South plays 5 :  50.0%
+        → South plays 4 :  50.0%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+  Target: 2+ tricks   (100.0%)
+    All first plays:
+      Lead A from North: 100.0% ◄ best
+      Lead K from North: 100.0% ◄ best
+      Lead J from North: 100.0% ◄ best
+      Lead 3 from North: 100.0% ◄ best
+      Lead 2 from North: 100.0% ◄ best
+      Lead 7 from South: 100.0% ◄ best
+      Lead 6 from South: 100.0% ◄ best
+      Lead 5 from South: 100.0% ◄ best
+      Lead 4 from South: 100.0% ◄ best
+
+    Strategy for Lead A from North (100.0%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  50.0% ◄
+        → South plays 6 :  50.0%
+        → South plays 5 :  50.0%
+        → South plays 4 :  50.0%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+    Strategy for Lead K from North (100.0%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  50.0% ◄
+        → South plays 6 :  50.0%
+        → South plays 5 :  50.0%
+        → South plays 4 :  50.0%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+  Target: 1+ tricks   (100.0%)
+    All first plays:
+      Lead A from North: 100.0% ◄ best
+      Lead K from North: 100.0% ◄ best
+      Lead J from North: 100.0% ◄ best
+      Lead 3 from North: 100.0% ◄ best
+      Lead 2 from North: 100.0% ◄ best
+      Lead 7 from South: 100.0% ◄ best
+      Lead 6 from South: 100.0% ◄ best
+      Lead 5 from South: 100.0% ◄ best
+      Lead 4 from South: 100.0% ◄ best
+
+    Strategy for Lead A from North (100.0%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  50.0% ◄
+        → South plays 6 :  50.0%
+        → South plays 5 :  50.0%
+        → South plays 4 :  50.0%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
+    Strategy for Lead K from North (100.0%):
+      East plays Q (6% of layouts):
+        → South plays 7 :   6.2% ◄
+        → South plays 6 :   6.2%
+        → South plays 5 :   6.2%
+        → South plays 4 :   6.2%
+      East plays T (13% of layouts):
+        → South plays 7 :  13.0% ◄
+        → South plays 6 :  13.0%
+        → South plays 5 :  13.0%
+        → South plays 4 :  13.0%
+      East plays 9 (26% of layouts):
+        → South plays 7 :  26.0% ◄
+        → South plays 6 :  26.0%
+        → South plays 5 :  26.0%
+        → South plays 4 :  26.0%
+      East plays 8 (50% of layouts):
+        → South plays 7 :  50.0% ◄
+        → South plays 6 :  50.0%
+        → South plays 5 :  50.0%
+        → South plays 4 :  50.0%
+      East plays void (5% of layouts):
+        → South plays 7 :   4.8% ◄
+        → South plays 6 :   4.8%
+        → South plays 5 :   4.8%
+        → South plays 4 :   4.8%
+
